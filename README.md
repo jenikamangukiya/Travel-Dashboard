@@ -56,11 +56,8 @@ This dashboard aims to answer the following business questions:
 
 # 7. Screenshots
 
-### Page 1 – Travel Overview
-[Add Screenshot Link Here]
+### Page 1 – Travel Overview: https://github.com/jenikamangukiya/Travel-Dashboard/blob/main/Travel%20Overview%20Snapshot.png
 
-### Page 2 – Destination & Cost Analysis
-[Add Screenshot Link Here]
+### Page 2 – Destination & Cost Analysis: https://github.com/jenikamangukiya/Travel-Dashboard/blob/main/Destination%20%26%20Cost%20Analysis%20Snapshot.png
 
-### Page 3 – Traveler Demographics
-[Add Screenshot Link Here]
+### Page 3 – Traveler Demographics: https://github.com/jenikamangukiya/Travel-Dashboard/blob/main/Traveler%20Demographics%20Snapshot.png
